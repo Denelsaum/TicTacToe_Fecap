@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe Moderno</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <meta name="description" content="Um jogo da velha moderno com design premium e responsivo.">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Tic-Tac-Toe</h1>
+        </header>
+
+        <div class="scoreboard">
+            <div class="score-card x-score">
+                <input type="text" id="player-x-name" value="Corinthians" class="player-name-input" minlength="1"
+                    maxlength="30">
+                <span id="x-wins">0</span>
+            </div>
+            <div class="score-card o-score">
+                <input type="text" id="player-o-name" value="Palmeiras" class="player-name-input" minlength="1"
+                    maxlength="30">
+                <span id="o-wins">0</span>
+            </div>
+        </div>
+
+        <div id="status" class="status-box x-turn">
+            Vez de: <span id="current-player-display">Corinthians</span>
+        </div>
+
+        <main class="board" id="board">
+            <div class="cell" data-index="0" id="cell-0"></div>
+            <div class="cell" data-index="1" id="cell-1"></div>
+            <div class="cell" data-index="2" id="cell-2"></div>
+            <div class="cell" data-index="3" id="cell-3"></div>
+            <div class="cell" data-index="4" id="cell-4"></div>
+            <div class="cell" data-index="5" id="cell-5"></div>
+            <div class="cell" data-index="6" id="cell-6"></div>
+            <div class="cell" data-index="7" id="cell-7"></div>
+            <div class="cell" data-index="8" id="cell-8"></div>
+        </main>
+
+        <div class="controls">
+            <button id="pause-btn">Pausar Jogo</button>
+            <button id="reset-btn">Nova Partida</button>
+            <button id="full-reset-btn" class="secondary-btn">Resetar Placar</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
